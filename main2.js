@@ -93,7 +93,7 @@
   var TESTIMONIALS = [
     { q: "Before this, our fees and attendance were in exercise books and we were always chasing numbers at the end of the term. Now the head teacher opens one screen and sees everything. Parents also stopped asking where their child's report was..", n: "ANAEL JOEL KIVUYO", r: "King`ori secondary school, Arusha", img: "kivuyo.jpg" },
     { q: "We used to miss orders at night because nobody was answering messages. Now the assistant replies straight away and takes the order, and in the morning we only have to confirm. It paid for itself in the first month.",         n: "IMAN MBOGO", r: "IMMO LAPTOPS, Dar es salaam", img: "immo.png" },
-    { q: "We were using a logo a cousin made years ago and every poster looked different. Now our shop, our Instagram and our receipts all look like the same business. Customers have started to say we look more serious.",    n: "DAVID JACKSON", r: "DEIV VISUAL, Dodoma", img: "deiv.png" }
+    { q: "We were using a logo a cousin made years ago and every poster looked different. Now our shop, our Instagram and our receipts all look like the same business. Customers have started to say we look more serious.",    n: "DAVID JACKSON", r: "DEIV VISUAL, Dodoma", img: "Deiv.png" }
   ];
 
   var INDUSTRIES = ["Retail & Shops", "Education & Schools", "Healthcare", "Finance & SACCOs", "Hospitality & Tourism", "Logistics & Transport", "Real Estate", "NGOs & Non-profits", "Agriculture", "Startups & SMEs"];
